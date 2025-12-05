@@ -1,0 +1,106 @@
+.slideWrapper {
+    position: relative;
+    background-color: black;
+    width: 100%;
+    overflow: hidden;
+    .slide {
+        position: relative;
+        line-height: 0;
+    }
+    #nft_2 {
+        .textBlock {
+            display: flex;
+            position: relative;
+            width:100%;
+            max-width: 100%;
+           
+            .itemsWrapper {
+                width: 100%;
+                height: 100%;
+                overflow: hidden;
+                position: absolute;
+            top: 0;
+            height: 100%;
+            /* margin: auto; */
+            .items {
+                padding: 12% 0%;
+                p {
+                    color: #fff;
+                    font-size: 1.35em;
+                    line-height: 1.2;
+                    font-weight: 500;
+                    padding-bottom: 4%;
+                    text-align: center;
+                    width: 50%;
+                
+                    align-items: center;
+                    justify-content: center;
+                    margin: auto;
+                }
+            }
+            
+            }
+            .vidBlock{                       
+                .desk_vid2{
+        position: relative;
+                }
+                .desk_vid2> div{
+        position: absolute;
+                }
+            }                        
+        }   
+        
+        .owl-carousel .owl-item {
+            width: 100% !important;
+        }
+        .owl-carousel {
+            .owl-stage {
+                position: relative;        
+                touch-action: manipulation;        
+            }
+        }
+        
+        .owl-stage {
+            display: flex;
+        }
+        @media only screen and (max-width:991px){
+            .textBlock{
+                display: flex;
+            position: relative;
+            width:200%;
+            max-width: 700%;
+            margin-left:-50%;
+           .itemsWrapper{
+            margin:auto;
+            padding:6% 5% 7% 5%;
+           }
+            }
+        }
+        
+    
+    } 
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+

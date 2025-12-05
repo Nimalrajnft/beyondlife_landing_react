@@ -1,0 +1,1546 @@
+$xl-width: 1200px;
+$lg-width: 992px;
+$md-width: 768px;
+$sm-width: 576px;
+
+$xl-max-width: 1160px;
+$lg-max-width: 882px;
+$md-max-width: 774px;
+$sm-max-width: 650px;
+
+$dark-color: #000;
+$little-dark-color: #222;
+$theme-color: #871dc4;
+$theme-color-lite: #c784ed;
+
+//#fc7a4f
+
+@font-face {
+  font-family: "neue_helveticabold";
+  src: url("../fonts/helvetica_neue_bold-webfont.woff2") format("woff2"),
+    url("../fonts/helvetica_neue_bold-webfont.woff") format("woff");
+  font-weight: 700;
+  font-style: normal;
+}
+
+@font-face {
+  font-family: "neue_helveticamedium";
+  src: url("../fonts/helvetica_neue_medium-webfont.woff2") format("woff2"),
+    url("../fonts/helvetica_neue_medium-webfont.woff") format("woff");
+  font-weight: 700;
+  font-style: normal;
+}
+
+@font-face {
+  font-family: "neue_helveticaroman";
+  src: url("../fonts/helvetica_neue_regular-webfont.woff2") format("woff2"),
+    url("../fonts/helvetica_neue_regular-webfont.woff") format("woff");
+  font-weight: normal;
+  font-style: normal;
+}
+
+$neue-helveticalight: "neue_helveticaroman" !important;
+$neue-helveticamedium: "neue_helveticamedium" !important;
+$neue-helveticabold: "neue_helveticabold" !important;
+$futura: "Furuta" !important;
+
+// new fonts
+
+@font-face {
+  font-family: "neue_helvetica_bold";
+  src: url("../fonts/new/Helvetica\ Neue\ LT\ 75\ Bold.ttf") format("truetype");
+}
+
+@font-face {
+  font-family: "neue_helvetica_light";
+  src: url("../fonts/new/Helvetica\ Neue\ LT\ 45\ Light.ttf") format("truetype");
+}
+
+@font-face {
+  font-family: "neue_helvetica_thin";
+  src: url("../fonts/new/Helvetica\ Neue\ LT\ 35\ Thin.ttf") format("truetype");
+}
+
+@font-face {
+  font-family: "neue_helvetica_ultralight";
+  src: url("../fonts/new/Helvetica\ Neue\ LT\ 25\ Ultra\ Light.ttf")
+    format("truetype");
+}
+
+@font-face {
+  font-family: "neue_helvetica_roman";
+  src: url("../fonts/new/Helvetica\ Neue\ LT\ 55\ Roman.ttf") format("truetype");
+}
+
+@font-face {
+  font-family: "neue_helvetica_medium";
+  src: url("../fonts/new/Helvetica\ Neue\ LT\ 65\ Medium.ttf")
+    format("truetype");
+}
+
+@font-face {
+  font-family: "neue_helvetica_heavy";
+  src: url("../fonts/new/Helvetica\ Neue\ LT\ 85\ Heavy.ttf") format("truetype");
+}
+
+@font-face {
+  font-family: "neue_helvetica_black";
+  src: url("../fonts/new/Helvetica\ Neue\ LT\ 95\ Black.ttf") format("truetype");
+}
+
+$neue-helvetica-thin: "neue_helvetica_thin" !important;
+$neue-helvetica-ultralight: "neue_helvetica_ultralight" !important;
+$neue-helvetica-light: "neue_helvetica_light" !important;
+$neue-helvetica-bold: "neue_helvetica_bold" !important;
+$neue-helvetica-roman: "neue_helvetica_roman" !important;
+$neue-helvetica-medium: "neue_helvetica_medium" !important;
+$neue-helvetica-heavy: "neue_helvetica_heavy" !important;
+$neue-helvetica-black: "neue_helvetica_black" !important;
+
+
+
+
+
+
+
+input {
+  -webkit-appearance: none;
+  -moz-appearance: none;
+  outline: none;
+}
+
+html,
+body,
+div,
+span,
+applet,
+object,
+iframe,
+h1,
+h2,
+h3,
+h4,
+h5,
+h6,
+p,
+blockquote,
+pre,
+a,
+abbr,
+acronym,
+address,
+big,
+cite,
+code,
+del,
+dfn,
+em,
+img,
+ins,
+kbd,
+q,
+s,
+samp,
+small,
+strike,
+strong,
+sub,
+sup,
+tt,
+var,
+b,
+u,
+i,
+center,
+dl,
+dt,
+dd,
+ol,
+ul,
+li,
+fieldset,
+form,
+label,
+legend,
+table,
+caption,
+tbody,
+tfoot,
+thead,
+tr,
+th,
+td,
+article,
+aside,
+canvas,
+details,
+embed,
+figure,
+figcaption,
+footer,
+header,
+hgroup,
+menu,
+nav,
+output,
+ruby,
+section,
+summary,
+time,
+mark,
+audio,
+video {
+  margin: 0;
+  padding: 0;
+  border: 0;
+  font-size: 100%;
+  font: inherit;
+  vertical-align: baseline;
+  -webkit-tap-highlight-color: transparent;
+  -webkit-touch-callout: none;
+  -webkit-user-select: none;
+  -khtml-user-select: none;
+  -moz-user-select: none;
+  -ms-user-select: none;
+  user-select: none;
+}
+h1,
+h2,
+h3,
+h4,
+h5,
+p {
+  line-height: 1.6;
+}
+* {
+  font-family: "Helvetica Neue", Futura, Trebuchet MS, Arial, sans-serif !important;
+  box-sizing: border-box;
+  line-height: 1.6;
+}
+
+a {
+  text-decoration: none;
+  color: #0d6efd;
+  display: inline-block;
+}
+
+a {
+  text-decoration: none;
+  color: inherit;
+  display: inline-block;
+}
+
+html {
+  @media screen and (min-width: 768px) {
+    font-size: 18px;
+  }
+  @media screen and (min-width: 1025px) {
+    font-size: 20px;
+  }
+  @media screen and (min-width: 1366px) {
+    font-size: 24px;
+  }
+  @media screen and (min-width: 1440px) {
+    font-size: 25px;
+  }
+
+  @media screen and (max-width: 767px) {
+    font-size: 16px;
+  }
+}
+ol,
+ul,
+dl {
+  list-style: none;
+}
+
+/*
+To change this license header, choose License Headers in Project Properties.
+To change this template file, choose Tools | Templates
+and open the template in the editor.
+*/
+/* 
+    Created on : 15-Aug-2021, 06:17:45
+    Author     : swapnil
+*/
+
+/* Animation Index Slide 1 */
+
+#sw_ab1.fadeUp .textBlock:first-of-type h1 {
+  opacity: 0;
+  animation-name: fadeUp_sl1;
+  animation-duration: 2s;
+  animation-direction: normal;
+  animation-fill-mode: forwards;
+  animation-iteration-count: 1;
+  animation-delay: 0s;
+  animation-timing-function: ease-out;
+}
+#sw_ab1.fadeUp .textBlock:first-of-type p:first-of-type {
+  opacity: 0;
+  animation-name: fadeUp2_sl1;
+  animation-duration: 1s;
+  animation-direction: normal;
+  animation-fill-mode: forwards;
+  animation-iteration-count: 1;
+  animation-delay: 1s;
+  animation-timing-function: ease-out;
+}
+#sw_ab1.fadeUp .textBlock:first-of-type #dIntro,
+#sw_ab1.fadeUp .textBlock:first-of-type img {
+  opacity: 0;
+  animation-name: fadeUp_sl1;
+  animation-duration: 1.5s;
+  animation-direction: normal;
+  animation-fill-mode: forwards;
+  animation-iteration-count: 1;
+  animation-delay: 2s;
+  animation-timing-function: ease-out;
+}
+
+@keyframes fadeUp_sl1 {
+  0% {
+    opacity: 0;
+    transform: translateY(50%);
+  }
+  100% {
+    opacity: 1;
+    transform: translateY(0%);
+  }
+}
+@keyframes fadeUp2_sl1 {
+  0% {
+    opacity: 0;
+  }
+  100% {
+    opacity: 1;
+  }
+}
+@keyframes fadeUp3_sl1 {
+  0% {
+    opacity: 0;
+  }
+  100% {
+    opacity: 1;
+  }
+}
+/* Animation Index Slide 3 */
+#sw_ab3.fadeUp #drops h1 {
+  opacity: 0;
+  animation-name: fadeUp_sl3;
+  animation-duration: 2s;
+  animation-direction: normal;
+  animation-fill-mode: forwards;
+  animation-iteration-count: 1;
+  animation-delay: 0s;
+  animation-timing-function: ease-out;
+}
+#sw_ab3.fadeUp .cardsWrapper {
+  opacity: 0;
+  animation-name: fadeUp2_sl3;
+  animation-duration: 2s;
+  animation-direction: normal;
+  animation-fill-mode: forwards;
+  animation-iteration-count: 1;
+  animation-delay: 1.8s;
+  animation-timing-function: ease-out;
+}
+#sw_ab33.fadeUp #drops h1 {
+  opacity: 0;
+  animation-name: fadeUp_sl3;
+  animation-duration: 2s;
+  animation-direction: normal;
+  animation-fill-mode: forwards;
+  animation-iteration-count: 1;
+  animation-delay: 0s;
+  animation-timing-function: ease-out;
+}
+#sw_ab33.fadeUp .cardsWrapper {
+  opacity: 0;
+  animation-name: fadeUp2_sl3;
+  animation-duration: 2s;
+  animation-direction: normal;
+  animation-fill-mode: forwards;
+  animation-iteration-count: 1;
+  animation-delay: 1.8s;
+  animation-timing-function: ease-out;
+}
+@keyframes fadeUp_sl3 {
+  0% {
+    opacity: 0;
+    transform: translateY(50%);
+  }
+  100% {
+    opacity: 1;
+    transform: translateY(0%);
+  }
+}
+@keyframes fadeUp2_sl3 {
+  0% {
+    opacity: 0;
+    transform: scale(50%);
+  }
+  100% {
+    opacity: 1;
+    transform: scale(100%);
+  }
+}
+/* Animation Index Slide 4 */
+
+#sw_ab4 .owl-theme .owl-dots {
+  position: absolute;
+  bottom: 0;
+  width: 100%;
+  margin-left: -0.8%;
+}
+
+#sw_ab4 .owl-theme .owl-dot {
+  width: 9em;
+  height: 0.3em;
+  margin: 1em 0em 1em 0em;
+  margin-left: 1%;
+  background: #d6d6d6;
+  border-radius: 0.3em;
+  overflow: hidden;
+}
+#sw_ab4 .owl-theme .owl-dots .owl-dot span {
+  width: 100%;
+  height: 100%;
+  display: block;
+  -webkit-backface-visibility: visible;
+  margin: 0px 0px;
+  padding-left: 2em;
+  margin-left: 0.5em;
+}
+#sw_ab4 .owl-theme .owl-dots .owl-dot:first-of-type span {
+  background: url("https://cdn.beyondlife.club/media/dot_1.png") no-repeat;
+  transform: translateX(-106%);
+  background-size: cover;
+}
+#sw_ab4 .owl-theme .owl-dots .owl-dot:last-of-type span {
+  background: url("https://cdn.beyondlife.club/media/dot_2.png") no-repeat;
+  transform: translateX(-106%);
+  background-size: cover;
+}
+#sw_ab4 .owl-theme .owl-dots .active span {
+  animation: animatedBackground 10s linear infinite;
+  -moz-animation: animatedBackground 10s linear infinite;
+  -webkit-animation: animatedBackground 10s linear infinite;
+  -ms-animation: animatedBackground 10s linear infinite;
+  -o-animation: animatedBackground 10s linear infinite;
+}
+
+@keyframes animatedBackground {
+  0% {
+    transform: translateX(-106%);
+  }
+  100% {
+    transform: translateX(-5%);
+  }
+}
+@-moz-keyframes animatedBackground {
+  0% {
+    transform: translateX(-106%);
+  }
+  100% {
+    transform: translateX(-5%);
+  }
+}
+@-webkit-keyframes animatedBackground {
+  0% {
+    transform: translateX(-106%);
+  }
+  100% {
+    transform: translateX(-5%);
+  }
+}
+@-ms-keyframes animatedBackground {
+  0% {
+    transform: translateX(-106%);
+  }
+  100% {
+    transform: translateX(-5%);
+  }
+}
+@-o-keyframes animatedBackground {
+  0% {
+    transform: translateX(-106%);
+  }
+  100% {
+    transform: translateX(-5%);
+  }
+}
+
+/* Animation Index Slide 9 */
+
+#sw_ab9.scaleIn > img {
+  animation-name: scaleIn;
+  animation-duration: 4s;
+  animation-direction: normal;
+  animation-fill-mode: forwards;
+  animation-iteration-count: 1;
+  animation-timing-function: ease-in;
+}
+#sw_ab9.scaleIn #ab_9 {
+  background-color: transparent;
+  animation-name: bg_change_ab_9;
+  animation-duration: 2s;
+  animation-direction: normal;
+  animation-fill-mode: forwards;
+  animation-iteration-count: 1;
+  animation-delay: 4s;
+  animation-timing-function: ease;
+}
+
+#sw_ab9.scaleIn .textBlock:first-of-type h1 {
+  opacity: 0;
+  animation-name: fadeUp_sl9;
+  animation-duration: 2s;
+  animation-direction: normal;
+  animation-fill-mode: forwards;
+  animation-iteration-count: 1;
+  animation-delay: 4.5s;
+  animation-timing-function: ease-out;
+}
+#sw_ab9.scaleIn .textBlock:first-of-type p {
+  opacity: 0;
+  animation-name: fadeUp_sl9;
+  animation-duration: 1s;
+  animation-direction: normal;
+  animation-fill-mode: forwards;
+  animation-iteration-count: 1;
+  animation-delay: 5.5s;
+  animation-timing-function: ease-out;
+}
+
+#sw_ab9.scaleIn .textBlock:last-of-type {
+  opacity: 0;
+  animation-name: fadeUp2_sl9;
+  animation-duration: 2s;
+  animation-direction: normal;
+  animation-fill-mode: forwards;
+  animation-iteration-count: 1;
+  animation-delay: 4.5s;
+  animation-timing-function: ease;
+}
+
+@keyframes scaleIn {
+  0% {
+    transform: scale(1);
+    opacity: 0;
+  }
+  50% {
+    opacity: 1;
+    transform: scale(1);
+  }
+  100% {
+    transform: scale(1.6);
+    opacity: 1;
+  }
+}
+
+@keyframes bg_change_ab_9 {
+  0% {
+    background-color: transparent;
+  }
+  100% {
+    background-color: rgba(0, 0, 0, 0.6);
+  }
+}
+
+@keyframes fadeUp_sl9 {
+  0% {
+    opacity: 0;
+    transform: translateY(80%);
+  }
+  100% {
+    opacity: 1;
+    transform: translateY(0%);
+  }
+}
+@keyframes fadeUp2_sl9 {
+  0% {
+    opacity: 0;
+  }
+  100% {
+    opacity: 1;
+  }
+}
+
+/* Animation  About Slide 1 */
+#sw_about1.fadeUp .textBlock h1 {
+  opacity: 0;
+  animation-name: fadeUp_about1;
+  animation-duration: 2s;
+  animation-direction: normal;
+  animation-fill-mode: forwards;
+  animation-iteration-count: 1;
+  animation-delay: 0s;
+  animation-timing-function: ease-out;
+}
+
+#sw_about1.fadeUp .textBlock p {
+  opacity: 0;
+  animation-name: fadeUp_about1;
+  animation-duration: 2s;
+  animation-direction: normal;
+  animation-fill-mode: forwards;
+  animation-iteration-count: 1;
+  animation-delay: 1s;
+  animation-timing-function: ease-out;
+}
+
+#sw_about1 .textBlock h1 {
+  /*    opacity:1;
+  animation-name: fadeOut_about1;
+  animation-duration: 2s;
+  animation-direction: normal;
+  animation-fill-mode: forwards;
+  animation-iteration-count:1;
+  animation-delay: 0s;
+  animation-timing-function: ease-out;*/
+}
+#sw_about1 .textBlock p {
+  /*    opacity:1;
+  animation-name: fadeOut_about1;
+  animation-duration: 2s;
+  animation-direction: normal;
+  animation-fill-mode: forwards;
+  animation-iteration-count:1;
+  animation-delay: 1s;
+  animation-timing-function: ease-out;*/
+}
+
+#reveal1 {
+  opacity: 0;
+  -webkit-transform: scale(0.9);
+  -moz-transform: scale(0.9);
+  -ms-transform: scale(0.9);
+  -o-transform: scale(0.9);
+  transform: scale(0.9);
+  -webkit-transition: all 1s ease-in-out;
+  -moz-transition: all 1s ease-in-out;
+  -ms-transition: all 1s ease-in-out;
+  -o-transition: all 1s ease-in-out;
+  transition: all 1s ease-in-out;
+}
+#reveal1.visible {
+  opacity: 1;
+  -webkit-transform: none;
+  -moz-transform: none;
+  -ms-transform: none;
+  -o-transform: none;
+  transform: none;
+}
+
+@keyframes fadeUp_about1 {
+  0% {
+    opacity: 0;
+    transform: translateY(80%);
+  }
+  100% {
+    opacity: 1;
+    transform: translateY(0%);
+  }
+}
+
+@keyframes fadeOut_about1 {
+  0% {
+    opacity: 1;
+    transform: translateY(0%);
+  }
+  100% {
+    opacity: 0;
+    transform: translateY(-80%);
+  }
+}
+
+/*  about slide 2  */
+
+#sw_about2.fadeUp .textBlock p {
+  opacity: 0;
+  animation-name: fadeUp_about2;
+  animation-duration: 2s;
+  animation-direction: normal;
+  animation-fill-mode: forwards;
+  animation-iteration-count: 1;
+  animation-delay: 5s;
+  animation-timing-function: ease-out;
+}
+
+@keyframes fadeUp_about2 {
+  0% {
+    opacity: 0;
+    transform: translateY(80%);
+  }
+  100% {
+    opacity: 1;
+    transform: translateY(0%);
+  }
+}
+
+/*  about slide 3  */
+#sw_about3.fadeUp .textBlock img {
+  opacity: 0;
+  animation-name: scaleUp_about3;
+  animation-duration: 2s;
+  animation-direction: normal;
+  animation-fill-mode: forwards;
+  animation-iteration-count: 1;
+  animation-delay: 0s;
+  animation-timing-function: ease-out;
+}
+#sw_about3 .textBlock p {
+  opacity: 0;
+}
+#sw_about3 .textBlock p.fadeUpPara:first-of-type {
+  opacity: 0;
+  animation-name: fadeUp_about3;
+  animation-duration: 2s;
+  animation-direction: normal;
+  animation-fill-mode: forwards;
+  animation-iteration-count: 1;
+  animation-delay: 0s;
+  animation-timing-function: ease-out;
+}
+
+#sw_about3 .textBlock p.fadeUpPara:last-of-type {
+  opacity: 0;
+  animation-name: fadeUp_about3;
+  animation-duration: 2s;
+  animation-direction: normal;
+  animation-fill-mode: forwards;
+  animation-iteration-count: 1;
+  animation-delay: 1s;
+  animation-timing-function: ease-out;
+}
+
+@keyframes fadeUp_about3 {
+  0% {
+    opacity: 0;
+    transform: translateY(30%);
+  }
+  100% {
+    opacity: 1;
+    transform: translateY(0%);
+  }
+}
+
+@keyframes scaleUp_about3 {
+  0% {
+    opacity: 0;
+    transform: scale(0.1) translateY(100%);
+  }
+  /*    40%{
+      transform:scale(0.5) translateY(50%);
+  }*/
+  100% {
+    opacity: 1;
+    transform: scale(1) translateY(0%);
+  }
+}
+
+/*  about slide 4  */
+#sw_about4 .imgBlock img {
+}
+#sw_about4.fadeUp .imgBlock img {
+  opacity: 0;
+  transform: scale(0.5) translateY(100%);
+  animation-name: scaleUp_about4;
+  animation-duration: 3s;
+  animation-direction: normal;
+  animation-fill-mode: forwards;
+  animation-iteration-count: 1;
+  animation-delay: 0s;
+  animation-timing-function: ease-out;
+}
+#sw_about4.fadeUp .textBlock {
+  opacity: 0;
+  animation-name: fadeUp_about4;
+  animation-duration: 2s;
+  animation-direction: normal;
+  animation-fill-mode: forwards;
+  animation-iteration-count: 1;
+  animation-delay: 3s;
+  animation-timing-function: ease-out;
+}
+
+@keyframes fadeUp_about4 {
+  0% {
+    opacity: 0;
+  }
+  100% {
+    opacity: 1;
+  }
+}
+
+@keyframes scaleUp_about4 {
+  0% {
+    opacity: 0;
+    transform: scale(0.5) translateY(100%);
+  }
+  50% {
+    transform: scale(0.5) translateY(50%);
+  }
+  100% {
+    opacity: 1;
+    transform: scale(1) translateY(0%);
+  }
+}
+
+#sw_ab1.fadeUp .textBlock:first-of-type .learnMore {
+  opacity: 0;
+  animation-name: fadeUp_sl1;
+  animation-duration: 1.5s;
+  animation-direction: normal;
+  animation-fill-mode: forwards;
+  animation-iteration-count: 1;
+  animation-delay: 2s;
+  animation-timing-function: ease-out;
+}
+
+/* Owl Fix */
+
+.owl-carousel .owl-wrapper,
+.owl-carousel .owl-item {
+  -webkit-backface-visibility: hidden;
+  -moz-backface-visibility: hidden;
+  -ms-backface-visibility: hidden;
+  -webkit-transform: translate3d(0, 0, 0);
+  -moz-transform: translate3d(0, 0, 0);
+  -ms-transform: translate3d(0, 0, 0);
+}
+
+/*
+To change this license header, choose License Headers in Project Properties.
+To change this template file, choose Tools | Templates
+and open the template in the editor.
+*/
+/* 
+    Created on : 15-Aug-2021, 06:17:45
+    Author     : swapnil
+*/
+
+/* Animation Index Slide 1 */
+
+#sw_ab1.fadeUp .textBlock:first-of-type h1 {
+  opacity: 0;
+  animation-name: fadeUp_sl1;
+  animation-duration: 2s;
+  animation-direction: normal;
+  animation-fill-mode: forwards;
+  animation-iteration-count: 1;
+  animation-delay: 0s;
+  animation-timing-function: ease-out;
+}
+#sw_ab1.fadeUp .textBlock:first-of-type p:first-of-type {
+  opacity: 0;
+  animation-name: fadeUp2_sl1;
+  animation-duration: 1s;
+  animation-direction: normal;
+  animation-fill-mode: forwards;
+  animation-iteration-count: 1;
+  animation-delay: 1s;
+  animation-timing-function: ease-out;
+}
+#sw_ab1.fadeUp .textBlock:first-of-type #dIntro,
+#sw_ab1.fadeUp .textBlock:first-of-type img {
+  opacity: 0;
+  animation-name: fadeUp_sl1;
+  animation-duration: 1.5s;
+  animation-direction: normal;
+  animation-fill-mode: forwards;
+  animation-iteration-count: 1;
+  animation-delay: 2s;
+  animation-timing-function: ease-out;
+}
+
+@keyframes fadeUp_sl1 {
+  0% {
+    opacity: 0;
+    transform: translateY(50%);
+  }
+  100% {
+    opacity: 1;
+    transform: translateY(0%);
+  }
+}
+@keyframes fadeUp2_sl1 {
+  0% {
+    opacity: 0;
+  }
+  100% {
+    opacity: 1;
+  }
+}
+@keyframes fadeUp3_sl1 {
+  0% {
+    opacity: 0;
+  }
+  100% {
+    opacity: 1;
+  }
+}
+/* Animation Index Slide 3 */
+#sw_ab3.fadeUp #drops h1 {
+  opacity: 0;
+  animation-name: fadeUp_sl3;
+  animation-duration: 2s;
+  animation-direction: normal;
+  animation-fill-mode: forwards;
+  animation-iteration-count: 1;
+  animation-delay: 0s;
+  animation-timing-function: ease-out;
+}
+#sw_ab3.fadeUp .cardsWrapper {
+  opacity: 0;
+  animation-name: fadeUp2_sl3;
+  animation-duration: 2s;
+  animation-direction: normal;
+  animation-fill-mode: forwards;
+  animation-iteration-count: 1;
+  animation-delay: 1.8s;
+  animation-timing-function: ease-out;
+}
+#sw_ab33.fadeUp #drops h1 {
+  opacity: 0;
+  animation-name: fadeUp_sl3;
+  animation-duration: 2s;
+  animation-direction: normal;
+  animation-fill-mode: forwards;
+  animation-iteration-count: 1;
+  animation-delay: 0s;
+  animation-timing-function: ease-out;
+}
+#sw_ab33.fadeUp .cardsWrapper {
+  opacity: 0;
+  animation-name: fadeUp2_sl3;
+  animation-duration: 2s;
+  animation-direction: normal;
+  animation-fill-mode: forwards;
+  animation-iteration-count: 1;
+  animation-delay: 1.8s;
+  animation-timing-function: ease-out;
+}
+@keyframes fadeUp_sl3 {
+  0% {
+    opacity: 0;
+    transform: translateY(50%);
+  }
+  100% {
+    opacity: 1;
+    transform: translateY(0%);
+  }
+}
+@keyframes fadeUp2_sl3 {
+  0% {
+    opacity: 0;
+    transform: scale(50%);
+  }
+  100% {
+    opacity: 1;
+    transform: scale(100%);
+  }
+}
+/* Animation Index Slide 4 */
+
+#sw_ab4 .owl-theme .owl-dots {
+  position: absolute;
+  bottom: 0;
+  width: 100%;
+  margin-left: -0.8%;
+}
+
+#sw_ab4 .owl-theme .owl-dot {
+  width: 9em;
+  height: 0.3em;
+  margin: 1em 0em 1em 0em;
+  margin-left: 1%;
+  background: #d6d6d6;
+  border-radius: 0.3em;
+  overflow: hidden;
+}
+#sw_ab4 .owl-theme .owl-dots .owl-dot span {
+  width: 100%;
+  height: 100%;
+  display: block;
+  -webkit-backface-visibility: visible;
+  margin: 0px 0px;
+  padding-left: 2em;
+  margin-left: 0.5em;
+}
+#sw_ab4 .owl-theme .owl-dots .owl-dot:first-of-type span {
+  background: url("https://cdn.beyondlife.club/media/dot_1.png") no-repeat;
+  transform: translateX(-106%);
+  background-size: cover;
+}
+#sw_ab4 .owl-theme .owl-dots .owl-dot:last-of-type span {
+  background: url("https://cdn.beyondlife.club/media/dot_2.png") no-repeat;
+  transform: translateX(-106%);
+  background-size: cover;
+}
+#sw_ab4 .owl-theme .owl-dots .active span {
+  animation: animatedBackground 10s linear infinite;
+  -moz-animation: animatedBackground 10s linear infinite;
+  -webkit-animation: animatedBackground 10s linear infinite;
+  -ms-animation: animatedBackground 10s linear infinite;
+  -o-animation: animatedBackground 10s linear infinite;
+}
+
+@keyframes animatedBackground {
+  0% {
+    transform: translateX(-106%);
+  }
+  100% {
+    transform: translateX(-5%);
+  }
+}
+@-moz-keyframes animatedBackground {
+  0% {
+    transform: translateX(-106%);
+  }
+  100% {
+    transform: translateX(-5%);
+  }
+}
+@-webkit-keyframes animatedBackground {
+  0% {
+    transform: translateX(-106%);
+  }
+  100% {
+    transform: translateX(-5%);
+  }
+}
+@-ms-keyframes animatedBackground {
+  0% {
+    transform: translateX(-106%);
+  }
+  100% {
+    transform: translateX(-5%);
+  }
+}
+@-o-keyframes animatedBackground {
+  0% {
+    transform: translateX(-106%);
+  }
+  100% {
+    transform: translateX(-5%);
+  }
+}
+
+/* Animation Index Slide 9 */
+
+#sw_ab9.scaleIn > img {
+  animation-name: scaleIn;
+  animation-duration: 4s;
+  animation-direction: normal;
+  animation-fill-mode: forwards;
+  animation-iteration-count: 1;
+  animation-timing-function: ease-in;
+}
+#sw_ab9.scaleIn #ab_9 {
+  background-color: transparent;
+  animation-name: bg_change_ab_9;
+  animation-duration: 2s;
+  animation-direction: normal;
+  animation-fill-mode: forwards;
+  animation-iteration-count: 1;
+  animation-delay: 4s;
+  animation-timing-function: ease;
+}
+
+#sw_ab9.scaleIn .textBlock:first-of-type h1 {
+  opacity: 0;
+  animation-name: fadeUp_sl9;
+  animation-duration: 2s;
+  animation-direction: normal;
+  animation-fill-mode: forwards;
+  animation-iteration-count: 1;
+  animation-delay: 4.5s;
+  animation-timing-function: ease-out;
+}
+#sw_ab9.scaleIn .textBlock:first-of-type p {
+  opacity: 0;
+  animation-name: fadeUp_sl9;
+  animation-duration: 1s;
+  animation-direction: normal;
+  animation-fill-mode: forwards;
+  animation-iteration-count: 1;
+  animation-delay: 5.5s;
+  animation-timing-function: ease-out;
+}
+
+#sw_ab9.scaleIn .textBlock:last-of-type {
+  opacity: 0;
+  animation-name: fadeUp2_sl9;
+  animation-duration: 2s;
+  animation-direction: normal;
+  animation-fill-mode: forwards;
+  animation-iteration-count: 1;
+  animation-delay: 4.5s;
+  animation-timing-function: ease;
+}
+
+@keyframes scaleIn {
+  0% {
+    transform: scale(1);
+    opacity: 0;
+  }
+  50% {
+    opacity: 1;
+    transform: scale(1);
+  }
+  100% {
+    transform: scale(1.6);
+    opacity: 1;
+  }
+}
+
+@keyframes bg_change_ab_9 {
+  0% {
+    background-color: transparent;
+  }
+  100% {
+    background-color: rgba(0, 0, 0, 0.6);
+  }
+}
+
+@keyframes fadeUp_sl9 {
+  0% {
+    opacity: 0;
+    transform: translateY(80%);
+  }
+  100% {
+    opacity: 1;
+    transform: translateY(0%);
+  }
+}
+@keyframes fadeUp2_sl9 {
+  0% {
+    opacity: 0;
+  }
+  100% {
+    opacity: 1;
+  }
+}
+
+/* Animation  About Slide 1 */
+#sw_about1.fadeUp .textBlock h1 {
+  opacity: 0;
+  animation-name: fadeUp_about1;
+  animation-duration: 2s;
+  animation-direction: normal;
+  animation-fill-mode: forwards;
+  animation-iteration-count: 1;
+  animation-delay: 0s;
+  animation-timing-function: ease-out;
+}
+
+#sw_about1.fadeUp .textBlock p {
+  opacity: 0;
+  animation-name: fadeUp_about1;
+  animation-duration: 2s;
+  animation-direction: normal;
+  animation-fill-mode: forwards;
+  animation-iteration-count: 1;
+  animation-delay: 1s;
+  animation-timing-function: ease-out;
+}
+
+#sw_about1 .textBlock h1 {
+  /*    opacity:1;
+  animation-name: fadeOut_about1;
+  animation-duration: 2s;
+  animation-direction: normal;
+  animation-fill-mode: forwards;
+  animation-iteration-count:1;
+  animation-delay: 0s;
+  animation-timing-function: ease-out;*/
+}
+#sw_about1 .textBlock p {
+  /*    opacity:1;
+  animation-name: fadeOut_about1;
+  animation-duration: 2s;
+  animation-direction: normal;
+  animation-fill-mode: forwards;
+  animation-iteration-count:1;
+  animation-delay: 1s;
+  animation-timing-function: ease-out;*/
+}
+
+#reveal1 {
+  opacity: 0;
+  -webkit-transform: scale(0.9);
+  -moz-transform: scale(0.9);
+  -ms-transform: scale(0.9);
+  -o-transform: scale(0.9);
+  transform: scale(0.9);
+  -webkit-transition: all 1s ease-in-out;
+  -moz-transition: all 1s ease-in-out;
+  -ms-transition: all 1s ease-in-out;
+  -o-transition: all 1s ease-in-out;
+  transition: all 1s ease-in-out;
+}
+#reveal1.visible {
+  opacity: 1;
+  -webkit-transform: none;
+  -moz-transform: none;
+  -ms-transform: none;
+  -o-transform: none;
+  transform: none;
+}
+
+@keyframes fadeUp_about1 {
+  0% {
+    opacity: 0;
+    transform: translateY(80%);
+  }
+  100% {
+    opacity: 1;
+    transform: translateY(0%);
+  }
+}
+
+@keyframes fadeOut_about1 {
+  0% {
+    opacity: 1;
+    transform: translateY(0%);
+  }
+  100% {
+    opacity: 0;
+    transform: translateY(-80%);
+  }
+}
+
+/*  about slide 2  */
+
+#sw_about2.fadeUp .textBlock p {
+  opacity: 0;
+  animation-name: fadeUp_about2;
+  animation-duration: 2s;
+  animation-direction: normal;
+  animation-fill-mode: forwards;
+  animation-iteration-count: 1;
+  animation-delay: 5s;
+  animation-timing-function: ease-out;
+}
+
+@keyframes fadeUp_about2 {
+  0% {
+    opacity: 0;
+    transform: translateY(80%);
+  }
+  100% {
+    opacity: 1;
+    transform: translateY(0%);
+  }
+}
+
+/*  about slide 3  */
+#sw_about3.fadeUp .textBlock img {
+  opacity: 0;
+  animation-name: scaleUp_about3;
+  animation-duration: 2s;
+  animation-direction: normal;
+  animation-fill-mode: forwards;
+  animation-iteration-count: 1;
+  animation-delay: 0s;
+  animation-timing-function: ease-out;
+}
+#sw_about3 .textBlock p {
+  opacity: 0;
+}
+#sw_about3 .textBlock p.fadeUpPara:first-of-type {
+  opacity: 0;
+  animation-name: fadeUp_about3;
+  animation-duration: 2s;
+  animation-direction: normal;
+  animation-fill-mode: forwards;
+  animation-iteration-count: 1;
+  animation-delay: 0s;
+  animation-timing-function: ease-out;
+}
+
+#sw_about3 .textBlock p.fadeUpPara:last-of-type {
+  opacity: 0;
+  animation-name: fadeUp_about3;
+  animation-duration: 2s;
+  animation-direction: normal;
+  animation-fill-mode: forwards;
+  animation-iteration-count: 1;
+  animation-delay: 1s;
+  animation-timing-function: ease-out;
+}
+
+@keyframes fadeUp_about3 {
+  0% {
+    opacity: 0;
+    transform: translateY(30%);
+  }
+  100% {
+    opacity: 1;
+    transform: translateY(0%);
+  }
+}
+
+@keyframes scaleUp_about3 {
+  0% {
+    opacity: 0;
+    transform: scale(0.1) translateY(100%);
+  }
+  /*    40%{
+      transform:scale(0.5) translateY(50%);
+  }*/
+  100% {
+    opacity: 1;
+    transform: scale(1) translateY(0%);
+  }
+}
+
+/*  about slide 4  */
+#sw_about4 .imgBlock img {
+}
+#sw_about4.fadeUp .imgBlock img {
+  opacity: 0;
+  transform: scale(0.5) translateY(100%);
+  animation-name: scaleUp_about4;
+  animation-duration: 3s;
+  animation-direction: normal;
+  animation-fill-mode: forwards;
+  animation-iteration-count: 1;
+  animation-delay: 0s;
+  animation-timing-function: ease-out;
+}
+#sw_about4.fadeUp .textBlock {
+  opacity: 0;
+  animation-name: fadeUp_about4;
+  animation-duration: 2s;
+  animation-direction: normal;
+  animation-fill-mode: forwards;
+  animation-iteration-count: 1;
+  animation-delay: 3s;
+  animation-timing-function: ease-out;
+}
+
+@keyframes fadeUp_about4 {
+  0% {
+    opacity: 0;
+  }
+  100% {
+    opacity: 1;
+  }
+}
+
+@keyframes scaleUp_about4 {
+  0% {
+    opacity: 0;
+    transform: scale(0.5) translateY(100%);
+  }
+  50% {
+    transform: scale(0.5) translateY(50%);
+  }
+  100% {
+    opacity: 1;
+    transform: scale(1) translateY(0%);
+  }
+}
+
+
+//newly added
+@media (min-width: 991px) {
+  html {
+    font-size: 13px;
+  }
+}
+
+@media (min-width: 1200px) {
+  html {
+    font-size: 13px;
+  }
+}
+
+@media screen and (min-width: 1567px) {
+  html {
+    font-size: 14px;
+  }
+}
+@media screen and (min-width: 1667px) {
+  html {
+    font-size: 15px;
+  }
+}
+
+// @media screen and (min-width: 1767px) and (max-width: 1866px) {
+//   html {
+//     font-size: 20px;
+//   }
+// }
+@media (min-width: 1800px) {
+  .pop-body-container .pop-nft-details .input-bid-container {
+    margin-top: 2rem !important;
+  }
+  html {
+    font-size: 17px;
+  }
+}
+@media screen and (min-width: 1867px) {
+  html {
+    font-size: 17px;
+  }
+}
+
+@media screen and (min-width: 1967px) {
+  html {
+    font-size: 19px;
+  }
+}
+
+@media screen and (min-width: 2067px) {
+  html {
+    font-size: 19px;
+  }
+}
+
+@media screen and (min-width: 2167px) {
+  html {
+    font-size: 20px;
+  }
+}
+
+@media screen and (min-width: 2267px) {
+  html {
+    font-size: 21px;
+  }
+}
+
+@media screen and (min-width: 2467px) {
+  html {
+    font-size: 22px;
+  }
+}
+
+@media screen and (min-width: 2567px) {
+  html {
+    font-size: 25px;
+  }
+}
+.no_height {
+  height: 83vh;
+}
+// @media screen and (min-width: 2667px) and (max-width: 2766px) {
+//   html {
+//     font-size: 25px;
+//   }
+// }
+// @media screen and (min-width: 2767px) and (max-width: 2866px) {
+//   html {
+//     font-size: 25px;
+//   }
+// }
+
+// @media screen and (min-width: 2867px) and (max-width: 2966px) {
+//   html {
+//     font-size: 25px;
+//   }
+// }
+
+@media screen and (min-width: 3066px) {
+  html {
+    font-size: 38px !important;
+  }
+}
+
+@media screen and (min-width: 4066px) {
+  html {
+    font-size: 38px !important;
+  }
+}
+@media screen and (min-width: 5066px) {
+  html {
+    font-size: 48px !important;
+  }
+}
+@media screen and  (min-width: 6066px) {
+  html {
+    font-size: 62px !important;
+  }
+}
+@media screen and (min-width: 7066px) {
+  html {
+    font-size: 72px !important;
+  }
+}
+// @media only screen and (max-width: 479px) {
+//   html {
+//     font-size: 13px !important;
+//   }
+// }
+@media (max-width: 767px) {
+  html {
+    font-size: 14px;
+  }
+  div#freshworks-container {
+    display: none;
+  }
+}
+.container-fluid {
+  padding: 0 2rem;
+  @media screen and (max-width: 479px) {
+    padding: 0 1rem !important;
+  }
+}
+
+@media screen and (min-width: 2561px) {
+  html {
+    font-size: 38px !important;
+  }
+}
+
+
+@media screen and (max-width: 2560px) {
+  html {
+    font-size: 36px !important;
+  }
+}
+@media screen and (max-width: 2140px) {
+  html {
+    font-size: 31px !important;
+  }
+}
+@media screen and (max-width: 1920px) {
+  html {
+    font-size: 26px !important;
+  }
+}
+@media screen and (max-width: 1536px) {
+  html {
+    font-size: 24px !important;
+  }
+}
+@media screen and (max-width: 1440px) {
+  html {
+    font-size: 22px !important;
+  }
+}
+@media screen and (max-width: 1366px) {
+  html {
+    font-size: 20px !important;
+  }
+}
+
+@media screen and (max-width: 1024px) {
+  html {
+    font-size: 20px !important;
+  }
+}
+
+@media screen and (max-width: 580px) {
+  html {
+    font-size: 14px !important;
+  }
+}
+@media screen and (max-width: 320px) {
+  html {
+    font-size: 12px !important;
+  }
+}

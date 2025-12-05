@@ -1,0 +1,59 @@
+.slideWrapper {
+    position: relative;
+    width: 100%;
+    overflow: hidden;
+}
+
+.imgBlock {
+    overflow: hidden;
+}
+
+#nft_3 {
+    background-color: #000;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    .imgBlock {
+        width: 50%;
+        img {
+            width: 100%;
+            margin: auto;
+            padding: 10.5% 7.5% 12.5% 17.8%;
+        }
+    }    
+    .textBlock {
+        width: 50%;
+        padding: 2% 9% 1% 7.5%;
+        p {
+            color: #fff;
+            font-size: 1.4em;
+            line-height: 1.15;
+            padding-bottom: 7%;
+        }
+    }
+    @media screen and (max-width:767px){
+        background-color: #000;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    height: 100vh;
+    .textBlock {
+        width: 100%;
+        padding: 5% 5% 14% 5%;       
+      }
+      .imgBlock {
+        width: 100%;
+        
+        img {
+            width: 92%;
+            padding: 15% 1%;
+            margin: 4%;
+          }
+      }
+    }
+    
+}
+
+
+

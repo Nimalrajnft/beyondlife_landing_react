@@ -1,0 +1,108 @@
+
+#ab_10 {
+  display: flex;
+  padding:1rem 0;
+  background-color: #fcfcfc;
+  .textBlock {
+    background-color: #fcfcfc;
+    width: 50%;
+    padding: 12% 9.2% 1% 9.2%;
+    color: black;
+    h1 {
+        font-size: 2.7em;
+        font-weight: 600;
+        line-height: 1.1;
+        padding-bottom: 12%;
+      }
+      p {
+        font-size: 1.15em;
+        line-height: 1.25;
+        width: 99%;
+        padding-bottom: 6%;
+      }
+      .learnMore
+  {
+    padding-bottom: 1.3rem;
+     a {
+    border-radius: 2em;
+    color: #000;
+    border: 1px solid #000;
+    width: 61%;
+    margin-top: 6.9%;
+    height: 2.6em;
+    display: flex;
+    align-items: center;
+    justify-content: flex-start;
+    padding-left: 1.3em;
+    background: url("../../../media/right-arrow.png") no-repeat;
+    background-position: 94% center;
+    background-size: 5%;
+    font-size: 0.8em;
+    font-weight: 600;
+    :hover {
+        background: url("../../../media/right_white.png") no-repeat;
+        color: #fff;
+        background-color: #000;
+        background-position: 94%;
+        background-size: 6%;
+      }
+  }
+  span {
+    display: inline-block;
+    height: 1em;
+    width: 1em;
+    background-color: #000;
+    margin-top: 0.28em;
+  }
+
+//   .imgBlock > img {
+//     padding: 1.1em 0em 1.1em 0.5em;
+//   }
+}
+  }
+
+
+// @media only screen and (max-width:767px){
+//     font-size: 0.5rem;
+//     .imgBlock{
+//         background-image: url("../../media/media/ab_10.png");
+//         background-repeat: no-repeat;
+//         background-size: contain;
+//         width:100%;
+//     // height: auto;
+//     }
+// }
+.imgBlock {
+    background-image: url("../../media/media/ab_10.png");
+    background-repeat: no-repeat;
+    background-size: cover;
+    color: #000;
+    width: 50%;
+    height: auto;
+    padding-top: 5rem ;
+    background-color: #fcfcfc;
+}
+@media only screen and (max-width:480px) {
+    flex-direction: column-reverse;
+    font-size: 0.93rem;
+    .textBlock{
+        width: 100%;
+
+    }
+    .imgBlock{
+        width: 100%;
+        height:60vh;
+        margin:0.3rem;
+    }
+    .learnMore{
+      a{
+        border-radius: 2em;
+        color: #000;
+        border: 1px solid #000;
+        width: 81%;
+      }
+
+    }
+}
+
+}

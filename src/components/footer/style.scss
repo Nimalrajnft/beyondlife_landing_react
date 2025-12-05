@@ -1,0 +1,338 @@
+#footer {
+  background-image: url("../../media/footer_bar.png");
+  background-repeat: no-repeat;
+  background-size: 100% auto;
+  background-position: top;
+  background-color: #000;
+  color: #fff;
+  display: flex;
+  flex-direction: column;
+  #fmenu1 {
+    display: flex;
+    width: 100%;
+    padding-bottom: 3.85em;
+    @media screen and (max-width: 991px) {
+      flex-wrap: wrap;
+    }
+    @media screen and (max-width: 480px) {
+      flex-direction: column;
+    }
+    .submenu {
+      display: flex;
+      padding: 3%;
+      align-items: flex-start;
+      justify-content: flex-start;
+      text-align: left;
+      
+      a {
+        text-decoration: none;
+        color: #fff !important;
+      }
+      &:nth-of-type(2) {
+        width: 36%;
+        @media screen and (max-width: 991px) {
+          width: 50%;
+        }
+        @media screen and (max-width: 480px) {
+          width: 100%;
+        }
+        ul {
+          width: 100%;
+          li a {
+            @media screen and (max-width: 480px) {
+              font-size: 0.78em;
+              padding: 2% 0% 3% 0%;
+              width: 100%;
+              background: url("../../media/right_white.png")
+                no-repeat;
+              background-position: center right;
+              background-size: 4%;
+            }
+          }
+        }
+      }
+      ul {
+        li {
+          a {
+            font-size: 0.78em;
+            padding: 0.4em 0.2em 1.5em 0.2em;
+            text-decoration: none;
+            color: #fff !important;
+            &:hover {
+              text-decoration: underline;
+            }
+          }
+        }
+      }
+      &:first-of-type {
+        width: 28%;
+        flex-direction: column;
+        justify-content: space-between;
+        @media screen and (max-width: 991px) {
+          width: 50%;
+        }
+        @media screen and (max-width: 480px) {
+          width: 100%;
+        }
+        h1 {
+          font-size: 1.5em;
+          font-weight: 700;
+          margin: 0.4em 0;
+        }
+        p {
+          font-size: 0.5em;
+          font-weight: 500;
+          width: 90%;
+        }
+      }
+      .support_mail {
+        margin: 1em 0 1em 0;
+        p {
+          font-size: 0.8em !important;
+          line-height: 1.5;
+        }
+      }
+      &:last-of-type {
+        width: 36%;
+        padding: 4% 3% 3% 4%;
+        @media screen and (max-width: 991px) {
+          width: 100%;
+        }
+       
+        form {
+          width: 100%;
+          label {
+            font-size: 0.95em;
+            padding-bottom: 6%;
+            display: block;
+            color: #fff;
+          }
+        }
+        .formGroup {
+          position: relative;
+          display: flex;
+          flex-direction: column;
+          position: relative;
+          .update-title{
+            margin:0.625rem;
+          }
+          .nft_form_email{
+            
+            border:none;
+          }
+          input[type="email"] {
+            position: relative;
+            height: 3em;
+            border-radius: 3em;
+            border:none;
+            width: 100%;
+            padding-left: 10%;
+            font-size: 0.8em;
+            background-color: #1f1f1f;
+            color: #a2a2a2;
+            @media screen and (max-width: 991px) {
+              padding-left: 1.5rem;
+            }
+          }
+          p.footer_email_error {
+            clear: both;
+            position: absolute;
+            margin-top: 10px !important;
+            color: #b92222 !important;
+            width: 100% !important;
+            font-size: 0.8em;
+            text-align: center !important;
+            left: auto;
+          }
+          .nft_form {
+            .submit-button {
+              position: absolute;
+              border: none;
+              right: 0.5rem;
+              top: 53%;
+              cursor: pointer;
+              height: 2rem;
+              width: 2rem;
+              text-indent: -9000px;
+              outline: none;
+              background-color: #3820FF;
+              border-radius: 50%;
+              .arrow-contain {
+                position: absolute;
+                top: 25%;
+                right: 25%;
+                color: white;
+                align-items: center;
+                justify-content: center;
+              }
+            }
+            .arrow-contain2 {
+              position: absolute;
+              top: 62%;
+              right: 5%;
+              color: white;
+              align-items: center;
+              justify-content: center;
+            }    
+            @media screen and (max-width: 767px) {
+              .submit-button {
+                position: absolute;
+                border: none;
+                right: 1%;
+                top: 53%;             
+              }
+              .arrow-contain2 {
+                position: absolute;
+                top: 63%;
+                right: 5%;
+                color:white;
+                align-items: center;
+                justify-content: center;
+              }
+            }      
+          }  
+          // input[type="submit"]  {
+          //   position: absolute;
+          //   right: 1%;
+          //   top: 6%;
+          //   width: 12%;
+          //   height: 86%;
+          //   text-indent: -9000px;
+          //   border-radius: 50%;
+          //   background-color: transparent;
+          //   background-image: url("../../media/blue_submit.png");
+          //   background-repeat: no-repeat;
+          //   background-position: center;
+          //   cursor: pointer;
+          //   background-size: contain;
+          //   border: none;
+          //   @media screen and (max-width: 991px) {
+          //     width: 3rem;
+          //     right: 0%;
+          //   }
+          // }
+        }
+      }
+    }
+    #socialMedia {
+      width: 100%;
+      ul {
+        display: flex;
+        width: 100%;
+        align-content: center;
+        flex-wrap: wrap;
+        justify-self: flex-start;
+        justify-content: flex-start;
+        li {
+          a {
+            text-indent: -9000px;
+            cursor: pointer;
+            width: 1.45em;
+            height: 1.45em;
+            background-size: contain;
+            font-size: 1.18em !important;
+            margin-right: 0.4em;
+          }
+          &#discord a {
+            background: url("../../media/social/discord.png")
+              no-repeat;
+            background-size: contain;
+          }
+          &#telegram a {
+            background: url("../../media/social/telegram.png")
+              no-repeat;
+            background-size: contain;
+          }
+          &#twitter a {
+            background: url("../../media/social/twitter.png")
+              no-repeat;
+            background-size: contain;
+          }
+          &#facebook a {
+            background: url("../../media/social/facebook.png")
+              no-repeat;
+            background-size: contain;
+          }
+          &#instagram a {
+            background: url("../../media/social/instagram.png")
+              no-repeat;
+            background-size: contain;
+          }
+          &#youtube a {
+            background: url("../../media/social/youtube.png")
+              no-repeat;
+            background-size: contain;
+          }
+        }
+      }
+    }
+  }
+  
+  #fmenu2 {
+    display: flex;
+    justify-content: space-between;
+    width: 94%;
+    padding: 1.2rem 0.2rem;
+    border-top: 2px solid #979797;
+    margin: auto 3%;
+    box-sizing: border-box;
+    @media screen and (max-width: 991px) {
+      flex-direction: column-reverse;
+      align-items: center;
+      text-align: center;
+    }
+    .submenu {
+      display: flex;
+      @media screen and (max-width: 991px) {
+        margin-top: 0.5rem;
+        margin-bottom: 0.5rem;
+      }
+      &:first-of-type {
+        font-size: 0.6em;
+        padding-left: 0;
+        width: 80%;
+        align-items: center;
+        color: #808080;
+        line-height: 1.3;
+        div {
+          margin-right: 2%;
+        }
+      }
+      &:last-of-type {
+        width: 50%;
+        align-items: center;
+        justify-content: flex-end;
+        a {
+          width: auto;
+          display: flex;
+          align-items: center;
+          justify-content: flex-end;
+          @media screen and (max-width: 991px) {
+            justify-content: center;
+          }
+          p {
+            font-size: 1em;
+            /* background: url(https://cdn.beyondlife.club/media/powered_by.png)no-repeat; */
+            padding-left: 1em;
+            background-position: left center;
+            white-space: nowrap;
+            &:after {
+              content: "|";
+              color: #fff;
+              font-size: inherit;
+              margin: auto 0.5em;
+            }
+          }
+        }
+
+        img {
+          width: 35%;
+          @media screen and (max-width:991px){
+            width:65%;
+          }
+          /* margin-left: 1em; */
+        }
+      }
+    }
+  }
+}

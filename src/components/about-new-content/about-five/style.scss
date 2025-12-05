@@ -1,0 +1,36 @@
+.main-area{
+display: flex;
+align-items:center ;
+justify-content: center;
+background-color: black;
+.square-box{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    height: 18.75rem;
+    width:18.75rem ;
+    background-color: yellow;
+
+}
+}
+
+[data-aos="new-animation-test"] {
+    
+    transition-property: transform, opacity;
+    opacity:0;
+    
+    transform:scale(0.5) translateY(100%);
+    &.aos-animate {
+        opacity:1;
+        transform:scale(1) translateY(0%);
+    }     
+  }
+
+[data-aos="new-animation-test2"]{
+    font-size: large;
+    transition-property:font-size;
+    &.aos-animate{
+        font-size:small;
+    }
+
+}

@@ -1,0 +1,55 @@
+.slideWrapper {
+    position: relative;
+    width: 100%;
+    overflow: hidden;
+    .slide {
+      position: relative;
+      line-height: 0;
+    }
+    #philosophy_2{
+      .textBlock {
+        padding: 7.5% 0% 6.5% 0%;
+        text-align: center;
+        background-color: #fcfcfc;
+        color:black;
+        h3 {
+          font-size: 2.35em;
+          width: 56.5%;
+          margin: auto;
+          line-height: 1.13;
+          font-weight: 500;
+        }
+      }    
+      .imgBlock {
+        overflow: hidden;
+        img{
+          width:100%;
+        }
+      }
+      @media only screen and (max-width:767px){
+         .textBlock {
+          padding: 22.5% 0% 22.5% 0%;
+          text-align: center;
+          h3 {
+            font-size: 2.15em;
+            width: 96%;
+            margin: auto;
+            line-height: 1.13;
+            font-weight: 500;
+          }          
+        }      
+      }
+    }   
+  }  
+
+
+
+
+
+
+
+
+
+
+
+

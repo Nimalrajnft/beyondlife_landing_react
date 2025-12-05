@@ -1,0 +1,307 @@
+// @import "../../../styles/common";
+.slideWrapper {
+  position: relative;
+  width: 100%;
+  overflow: hidden;
+  #ab_5 {
+    background: url("../../../media/bg_5.png");
+    background-size: 638%;
+    background-position: top center;
+    background-repeat: no-repeat;
+    .textBlock {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-direction: column;
+      color: #fff;
+      padding: 6.2em 3em;      
+      @media screen and (max-width: 767px) {
+        padding: 3.2em 2em;
+      }
+      h1 {
+        font-size: 1.9em;
+        font-weight: 500;
+        text-transform: uppercase;
+        line-height: 1.6;
+      }
+      p {
+        font-size: 1.05em;
+        width: 45%;
+        margin: auto;
+        text-align: center;
+        line-height: 1.4;
+        @media screen and (max-width: 767px) {
+          width: 100%;
+        }
+        .interest_email_error {
+          color: #fff !important;
+          position: absolute;
+          left: 20px;
+          margin-top: 10px !important;
+          text-align: left !important;
+        }
+      }
+      #nft_form{
+      
+          width: 36%;
+          padding: 4% 3% 3% 4%;
+          @media screen and (max-width: 991px) {
+            width: 100%;
+          }
+          form {
+            width: 100%;
+            label {
+              font-size: 0.95em;
+              padding-bottom: 6%;
+              display: block;
+              color: #fff;
+            }
+          }
+          .formGroup {
+            position: relative;
+            display: flex;
+            flex-direction: column;
+            position: relative;
+            border:none;
+            
+            .update-title{
+              margin:0.625rem;
+            }
+            .nft_form_email{
+              &::placeholder{
+                color:white;
+              }
+              border:none;
+            }
+            input[type="email"] {
+              position: relative;
+              height: 3em;
+              border-radius: 3em;
+              border:none;
+              border-color: none;
+              width: 100%;
+              padding-left: 10%;
+              font-size: 0.8em;
+              background-color:  rgba(255, 255, 255, 0.5);
+              color:white;
+              @media screen and (max-width: 991px) {
+                padding-left: 1.5rem;
+              }
+            }
+            p.footer_email_error {
+              clear: both;
+              position: absolute;
+              margin-top: 10px !important;
+              color: #b92222 !important;
+              width: 100% !important;
+              font-size: 0.8em;
+              text-align: center !important;
+              left: auto;
+            }
+            .nft_form {
+              .submit-button {
+                position: absolute;
+                border: none;
+                right: 0.5rem;
+                top: 11%;
+                cursor: pointer;
+                height: 2rem;
+                width: 2rem;
+                text-indent: -9000px;
+                outline: none;
+                background-color: #956cdc;
+                border-radius: 50%;
+                .arrow-contain {
+                  position: absolute;
+                  top: 25%;
+                  right: 25%;
+                  color: white;
+                  align-items: center;
+                  justify-content: center;
+                }
+              }
+              .arrow-contain2 {
+                position: absolute;
+                top: 30%;
+                right: 5%;
+                color: black;
+                align-items: center;
+                justify-content: center;
+              }    
+              @media screen and (max-width: 767px) {
+                .submit-button {
+                  position: absolute;
+                  border: none;
+                  right: 1%;
+                  top: 11%;             
+                }
+                .arrow-contain2 {
+                  position: absolute;
+                  top: 25%;
+                  right: 5%;
+                  color: black;
+                  align-items: center;
+                  justify-content: center;
+                }
+              }      
+            }                    
+        }
+        .nft_email_error{
+          font-size: 1.05em;
+           width: 100%; 
+          margin: auto;
+          text-align: center;
+          line-height: 1.4;
+        }
+      }
+      
+      .optionBlocksWrapper {
+        display: grid;
+        align-items: normal;
+        justify-content: space-between;
+        width: 83%;
+        align-self: center;
+        color: #000;
+        grid-template-columns: repeat(4, 1fr);
+        grid-auto-rows: 1fr;
+        grid-column-gap: 4%;
+        grid-row-gap: 2%;
+        @media screen and (min-width: 481px) and (max-width: 1024px) {
+          grid-template-columns: repeat(2, 1fr);
+          width: 96%;
+          grid-row-gap: 4%;
+        }
+        @media screen and (max-width: 480px) {
+          grid-template-columns: repeat(1, 1fr);
+        }
+        .optionBlocks {
+          flex-basis: 27.8%;
+          background-color: rgba(255, 255, 255, 0.5);
+          display: flex;
+          flex-direction: column;
+          justify-content: center;
+          align-items: center;
+          padding: 11% 5%;
+          border-radius: 0.5em;
+          @media screen and (min-width: 481px) and (max-width: 1024) {
+            flex-basis: 30.8%;
+          }
+          @media screen and (max-width: 480px) {
+            flex-basis: 80%;
+          }
+          img {
+            width: 45%;
+            margin-bottom: 12%;
+          }
+          h3 {
+            font-size: 1.05em;
+            padding-bottom: 0.1em;
+           
+            text-align: center;
+            line-height: 1.3;
+            @media screen and (max-width: 1440px) {
+              font-size: 1em;
+            }
+          }
+          p {
+            font-size: 0.76em !important;
+            width: 90% !important;
+            @media screen and (max-width: 1440px) {
+              font-size: 0.7em !important;
+            }
+          }
+        }
+      }
+    }
+  }
+  @media only screen and (max-width:480px){
+    #ab_5{
+      background: url("../../../media/bg_5.png");
+      background-size: 838%;
+      .textBlock {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        flex-direction: column;
+        color: #fff;
+        padding: 19% 4% 11% 4%;
+        h1 {
+          font-size: 1.9em;
+          font-weight: 500;
+          padding-bottom: 1%;
+        }
+        p {
+          font-size:1.05em;
+          width: 100%;
+          margin: auto;
+          text-align: center;
+          line-height: 1.3;
+          font-weight: 500;
+        }
+       
+        
+       
+        .formGroup {
+          margin: 2.8em 0em 4.3em 0em;
+          position: relative;
+          .nft_email_error{
+            margin-bottom: 1em;
+          }
+          input[type="email"] {
+            border-radius: 2em;
+            background-color: rgba(255, 255, 255, 0.5);
+            border: none;
+            width: 18em;
+            padding: 0.7em 4em 0.7em 0.8em;
+            font-size: 1em;
+            line-height: 1;
+          }
+          // input[type="submit"] {
+          //   position: absolute;
+          //   border: none;
+          //   right: 1%;
+          //   top: 8%;
+          //   cursor: pointer;
+          //   background: url("../../../media/ab_5_submit.png");
+          //   background-repeat: no-repeat;
+          //   background-size: contain;
+          //   height: 81%;
+          //   width: 13%;
+          //   text-indent: -9000px;
+          //   outline: none;
+          // }
+        }
+        .optionBlocksWrapper {
+          display: flex;
+          align-items: normal;
+          width: 92%;
+          flex-direction: column;
+          margin-bottom: 4%;
+          .optionBlocks {
+            flex-basis: auto;
+            margin-bottom: 8%;
+            h3 {
+              font-size: 1.15em;
+              padding-bottom: 0.3em;
+            }
+            p {
+              font-size: 0.82em !important;
+              width: 91% !important;
+              padding-bottom: 9%;
+            }
+            img {
+              width: 49%;
+              margin-bottom: 13.5%;
+            }
+          }
+        }
+      }
+
+    }                     
+    
+   
+   
+  }
+}
+
+

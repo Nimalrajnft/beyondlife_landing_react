@@ -1,0 +1,329 @@
+
+  // .tq_1 .fpp_w {
+  //   margin-top: 5em;
+  //   margin-bottom: 5em;
+  // }
+  // .tq_1 .fpp_cnt a {
+  //   padding: 1em 2em;
+  // }
+
+  .contentPlace2 {
+    background-color: #000;
+ 
+    #s_pop {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      height: 100vh;
+      margin: 0 auto;
+      z-index: 1000;
+       overflow: hidden;
+     
+      .fpp_w {                          
+          height: 100%;
+          height: 50vh;
+        .fpp_inr{
+          max-width: 33em;
+          margin: 0 auto;
+          width: 100%;
+          position: relative;
+          display: flex;
+          align-items: center;
+          justify-content: center;
+          background: #fcfcfc;
+          border-radius: 0.6em;
+          position: relative;
+          overflow: hidden;
+              border: 1px solid #eee;
+          height: 100%;
+          height: 50vh;
+          .fpp_img {
+            height: 100%;
+              flex: 45%;
+              img{
+                width: 100%;
+                height: 100%;
+                object-fit: cover;
+                max-width: 100%;
+              }
+          }
+          .fpp_cnt {
+            text-align: center;
+          padding: 0 3em;
+          flex: 70%;
+          h2{
+            line-height: 1.6;
+            font-weight: bold;
+            margin-bottom: 0.6em;
+          }
+          p{
+            font-size: 0.6em;
+            color: #939393;
+            line-height: 1.6;
+          }
+          a{
+            cursor: pointer;
+            text-decoration: none;
+            outline: none;
+                      background: #000;
+                      color: #fff;
+                      padding: 0.6em 2.8em;
+                      border-radius: 1em;
+                      margin-top: 2em;
+                      font-size: 0.5em;
+          }
+          }
+        }
+
+       
+      }
+    }
+
+    @media screen and (max-width:767px){
+      #s_pop{
+        .fpp_w{
+          height: 80vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-direction: column;
+       top: 0;
+      left: auto;
+      right: auto;
+      margin: 0 auto;
+      z-index: 1  000;
+      bottom: auto;
+      margin-left: 1em;
+      margin-right: 1em;
+      .fpp_inr{
+        max-width: 84%;
+        margin: 0 auto;
+        width: 100%;
+        position: relative;
+        display: block;
+        align-items: center;
+        justify-content: center;
+        background: #fcfcfc;
+        border-radius: 0.6em;
+        position: relative;
+        overflow: hidden;
+        height: auto;
+        padding: 2em;
+        .fpp_img{
+          height: auto;
+    flex: 45%;
+    margin-bottom: 1em;
+          img{
+            width: 100%;
+    height: 50vh;
+    object-fit: cover;
+    max-width: 100%;
+    border-radius: 0.6em;
+          }
+        }
+        .fpp_cnt{
+          font-size: 170%;
+    padding: 0 1em;
+          h2{
+            font-weight: bold;
+            margin-bottom: 0.2em;
+          }
+          p{
+            font-size: 0.6em;
+            color: #939393;
+          }
+          a{
+            
+          }
+        }
+      }
+         
+        }
+      }
+    }
+
+    @media screen and (max-width:480px){
+      #s_pop{
+        .fpp_w{
+          
+          margin-top: 5em;
+    margin-bottom: 5em;
+    margin-left: 1em;
+    margin-right: 1em;
+          .fpp_inr{
+            padding: 1em;
+            .fpp_img{
+              img{
+                height: 40vh;
+              }
+            }
+            .fpp_cnt{
+              font-size: 140%;
+              padding: 0 1em;
+              h2{
+      
+              }
+              p{
+      
+              }
+              a{
+              
+              }
+            }
+          }
+         
+        }
+      }
+    }
+
+  }
+  
+
+
+// @media only screen and (max-width: 991px) {
+//   .mainWrapper{
+//     .contentPlace{
+//       #s_pop{
+//         .fpp_w {
+//           display: flex;
+       
+//           justify-content: center;
+//           height: 40em;
+//           width: 20em;
+//           flex-direction: column;
+//         }
+//       }
+//     }
+   
+//   }
+ 
+// }
+// @media only screen and (max-width:480px){
+//   .slideWrapper {
+//     position: relative;
+//     width: 100%;
+//     overflow: hidden;
+// }
+//   div#s_pop {
+//     position: relative;
+// }
+// #ab_2 {
+//   display: flex;
+//   justify-content: center;
+//   text-align: center;
+//   align-items: center;
+//   background-color: #000;
+// }
+
+// .slide {
+//   position: relative;
+//   line-height: 0;
+// }
+
+// // .slide {
+// //   width: 100%;
+// //   min-width: 320px;
+// //   max-width: 480px;
+// //   /* flex-direction: column; */
+// // }
+
+// .tq_1 .fpp_w {
+//   margin-top: 5em;
+//   margin-bottom: 5em;
+// }
+// .fpp_inr {
+//   padding: 1em;
+// }
+// .fpp_inr {
+//   max-width: 84%;
+//   margin: 0 auto;
+//   width: 100%;
+//   position: relative;
+//   display: block;
+//   align-items: center;
+//   justify-content: center;
+//   background: #fcfcfc;
+//   border-radius: 0.6em;
+//   position: relative;
+//   overflow: hidden;
+//   height: auto;
+//   height: 70vh;
+// }
+
+// .fpp_img {
+//   height: 100%;
+//   flex: 45%;
+//   margin-bottom: 1em;
+// }
+
+// .fpp_img img {
+//   height: 40vh;
+// }
+// .fpp_img img {
+//   width: 100%;
+//   object-fit: cover;
+//   max-width: 100%;
+//   border-radius: 0.6em;
+// }
+// input, a, img, textarea {
+//   outline: none;
+// }
+
+// .fpp_cnt {
+//   font-size: 140%;
+//   padding: 0 1em;
+// }
+// .fpp_cnt {
+//   text-align: center;
+
+//   flex: 70%;
+// }
+
+// .fpp_cnt h2 {
+//   font-weight: bold;
+//   margin-bottom: 0.2em;
+//   line-height: 1.6;
+// }
+
+// .fpp_cnt p {
+//   font-size: 0.6em;
+//   color: #939393;
+// }
+
+// p {
+//   line-height: 1.6;
+// }
+
+// .tq_1 .fpp_cnt a {
+//   padding: 1em 2em;
+// }
+
+// .fpp_cnt a {
+//   background: #000;
+//   color: #fff;
+
+//   border-radius: 1em;
+//   margin-top: 2em;
+//   font-size: 0.7em;
+// }
+// a {
+//   text-decoration: none;
+
+//   display: inline-block;
+// }
+
+// a {
+//   cursor: pointer;
+//   outline: none;
+// }
+
+// }
+
+.thankyou-content {
+  width: 100vw;
+  height: max-content;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background-color: #000;
+}

@@ -1,0 +1,179 @@
+@import "../../../styles/common";
+
+
+
+.card-one-wrapper {
+  position: relative;
+  width: 100%;
+  overflow: hidden;
+  .slide {
+    position: relative;
+    line-height: 0;
+
+    img {
+      width: 100%;
+      &.artist_1 {
+        animation-name: banner_fade;
+        animation-timing-function: ease-in-out;
+        animation-iteration-count: infinite;
+        animation-duration: 2s;
+        animation-direction: alternate;
+        position: absolute;
+        left: 0;
+        bottom: 0;
+        top: 0;
+      }
+      @media screen and (max-width: 480px) {
+        width: 287%;
+        margin-left: -166%;
+      }
+    }
+  }
+  #ab_1 {
+    .textBlock {
+      position: absolute;
+      top: 0;
+      left: 0;
+      height: 100%;
+      width: 50%;
+      display: flex;
+      flex-direction: column;
+      color: #fff;
+      line-height: 1.4;
+      margin-left: 8.9%;
+      margin-top: 10.4%;
+      &:first-of-type {
+        h1 {
+          font-size: 2.83em;
+          line-height: 1.2;
+          padding-bottom: 0.35em;
+          font-family: $neue-helvetica-roman;
+          @media screen and (max-width: 991px) {
+            font-size: 1.83em;
+            max-width: 15rem;
+          }
+          @media screen and (max-width:480px){
+            max-width: max-content;
+          }
+          
+        }
+        p {
+          &:last-of-type {
+            width: 68%;
+            font-size: 0.76em;
+            line-height: 1.5;
+          }
+          &#dIntro {
+            @media screen and (max-width: 991px) {
+              font-size: 0.55rem;
+            }
+            @media screen and (max-width: 480px) {
+              display: none;
+            }
+          }
+        }
+      }
+      @media screen and (max-width:480px){
+        top: 6.5em;
+        margin-left: 3.9%;
+        width: 90%;
+      }
+    }
+  }
+  &#sw_ab1 {
+    .learnMore {
+      a {
+        // border-radius: 2em;
+        // color: #fff;
+        // border: 1px solid #fff;
+        // width: 45%;
+        // margin-top: 6.5%;
+        // height: 2.6em;
+        // display: flex;
+        // align-items: center;
+        // justify-content: flex-start;
+        // padding-left: 1.3em;
+        // background: url(https://cdn.beyondlife.club/media/right_white.png)
+        //   no-repeat;
+        // background-position: 94% center;
+        // background-size: 7%;
+        // font-size: 0.7em;
+        // font-weight: 600;
+        // text-transform: uppercase;
+        // background-color: #473f3f;
+
+
+        //onsite
+        border-radius: 2em;
+    color: #fff;
+    border: 1px solid #fff;
+    width: 40%;
+    margin-top: 6.5%;
+    height: 2.6em;
+    display: flex;
+    align-items: center;
+    justify-content: flex-start;
+    padding-left: 1.3em;
+    background: url("../../media/media/right_white.png") no-repeat;
+    background-position: 94% center;
+    background-size: 10%;
+    font-size: 0.7em;
+    font-weight: 600;
+    // text-transform: uppercase;
+    background-color: #473f3f;
+
+        @media screen and (max-width: 991px) {
+          // font-size: 0.5rem;
+          // background-size: 5%;
+          width:60%;
+          background-size: 10%;
+        }
+        @media screen and (max-width: 480px) {
+          // font-size: 0.5rem;
+          // background-size: 5%;
+          width:60%;
+          background-size: 8%;
+        }
+        @media screen and (max-width: 716px) and (min-width:581px){
+          font-size:.5em;
+          width:60%;
+          background-size: 8%;
+        }
+      }
+    }
+  }
+}
+
+
+//mobile
+#mIntro {
+  display: none;
+  padding: 16% 4% 15% 4%;
+  font-size: 1.9em;
+  font-weight: 600;
+  line-height: 1.23;
+  color:black;
+}
+@media only screen and (max-width:480px){
+  #mIntro {
+    display: block;
+    background: #fcfcfc;
+  }
+}
+
+// Animations
+
+@keyframes banner_fade {
+  0% {
+    opacity: 1;
+  }
+  25% {
+    opacity: 1;
+  }
+  75% {
+    opacity: 0;
+  }
+  100% {
+    opacity: 0;
+  }
+}

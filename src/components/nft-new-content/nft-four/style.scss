@@ -1,0 +1,74 @@
+.slideWrapper {
+    position: relative;
+    width: 100%;
+    overflow: hidden;
+}
+
+.imgBlock {
+    overflow: hidden;
+}
+
+#nft_4 {
+    display: flex;
+    background-color: #fcfcfc;
+    align-items: center;
+    justify-content: center;
+    .textBlock {
+        width: 50%;
+        padding: 0% 5.7% 1% 9.5%;
+        p {
+            color: #000;
+            font-size: 1.4em;
+            line-height: 1.15;
+            padding-bottom: 7%;
+        }
+        a {
+            border-radius: 2em;
+            color: #000;
+            border: 1px solid #000;
+            width: 61%;
+            margin-top: 6.9%;
+            height: 2.6em;
+            display: flex;
+            align-items: center;
+            justify-content: flex-start;
+            padding-left: 1.3em;
+            background: url("https://cdn.beyondlife.club/media/right-arrow.png") no-repeat;
+            background-position: 94% center;
+            background-size: 5%;
+            font-size: 0.8em;
+            font-weight: 600;
+        }
+    }
+
+    .imgBlock {
+        width: 50%;
+        img {
+            width: 100%;
+            margin: auto;
+            padding: 16.5% 15.8% 12.5% 0%;
+        }
+    }
+
+    @media screen and (max-width:767px){
+        width: 100%;
+    display: flex;
+    flex-direction: column-reverse;
+    .textBlock {
+        width: 100%;
+        padding: 5% 5% 14% 5%;
+      }
+      .imgBlock {
+        width: 100%;
+        img {
+            width: 92%;
+            padding: 15% 1%;
+            margin: 4%;
+          }
+      }
+    }
+    
+}
+
+
+

@@ -1,0 +1,86 @@
+{
+  "name": "new-app",
+  "version": "0.1.0",
+  "homepage": "https://accounts.beyondlife.club/",
+  "private": true,
+  "dependencies": {
+    "@ramp-network/ramp-instant-sdk": "^3.0.0",
+    "@testing-library/jest-dom": "^5.11.4",
+    "@testing-library/react": "^11.1.0",
+    "@testing-library/user-event": "^12.1.10",
+    "actioncable": "^5.2.6",
+    "animate.css": "^4.1.1",
+    "aos": "^3.0.0-beta.6",
+    "axios": "^0.21.1",
+    "bootstrap": "^5.1.0",
+    "dayjs": "^1.10.7",
+    "jsencrypt": "^3.2.1",
+    "libphonenumber-js": "^1.9.37",
+    "moment": "^2.29.1",
+    "react": "^17.0.1",
+    "react-app-polyfill": "^2.0.0",
+    "react-bootstrap": "^2.0.0-beta.5",
+    "react-content-loader": "^6.0.3",
+    "react-cookies": "^0.1.1",
+    "react-copy-to-clipboard": "^5.0.4",
+    "react-credit-card-input": "^1.1.5",
+    "react-dom": "^17.0.1",
+    "react-fade-in": "^2.0.1",
+    "react-google-recaptcha": "^2.1.0",
+    "react-helmet": "^6.1.0",
+    "react-icons": "^4.1.0",
+    "react-ippopay": "^1.0.4",
+    "react-multi-lang": "^2.1.1",
+    "react-otp-input": "^2.4.0",
+    "react-owl-carousel": "^2.3.3",
+    "react-phone-input-2": "^2.14.0",
+    "react-plaid-link": "^3.2.1",
+    "react-player": "^2.9.0",
+    "react-qr-code": "^2.0.2",
+    "react-redux": "^7.2.2",
+    "react-responsive-carousel": "^3.2.22",
+    "react-router-dom": "^5.2.0",
+    "react-router-hash-link": "^2.4.3",
+    "react-scripts": "4.0.1",
+    "react-select": "^3.2.0",
+    "react-toastify": "^8.0.2",
+    "react-toggle-button": "^2.2.0",
+    "react-transition-group": "^4.4.2",
+    "redux": "^4.0.5",
+    "redux-devtools-extension": "^2.13.8",
+    "redux-localstorage-simple": "^2.3.1",
+    "redux-thunk": "^2.3.0",
+    "sass": "^1.94.2",
+    "styled-components": "^5.3.3",
+    "swiper": "^6.8.4",
+    "web-vitals": "^0.2.4",
+    "websocket": "^1.0.34"
+  },
+  "scripts": {
+    "start": "react-scripts start",
+    "build": "react-scripts build",
+    "test": "react-scripts test",
+    "eject": "react-scripts eject"
+  },
+  "eslintConfig": {
+    "extends": [
+      "react-app",
+      "react-app/jest"
+    ]
+  },
+  "browserslist": {
+    "production": [
+      ">0.2%",
+      "not dead",
+      "not op_mini all"
+    ],
+    "development": [
+      "last 1 chrome version",
+      "last 1 firefox version",
+      "last 1 safari version"
+    ]
+  },
+  "devDependencies": {
+    "@babel/preset-react": "^7.16.5"
+  }
+}

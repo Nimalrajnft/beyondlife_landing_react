@@ -1,0 +1,42 @@
+.bl_header {
+    position: absolute;
+    width: 100%;
+    z-index: 1;
+    color: #fff;
+  }
+  
+  .bl_logo span {
+    display: block;
+    text-align: right;
+    font-size: 0.6rem;
+  }
+  
+  .bl_logo {
+    max-width: 10rem;
+    font-size: 1.5rem;
+    font-weight: 900;
+  }
+  
+  .flex-nav {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+  }
+  .drop_login {
+    color: #fff;
+    padding: 4px 20px;
+    display: flex;
+    border: 2px solid #fff;
+    border-radius: 50px;
+    display: none;
+    &:hover,
+    &:focus {
+      color: #fff;
+    }
+  }
+  
+  @media screen and (max-width: 767px) {
+    .drop_login {
+      display: flex;
+    }
+  }

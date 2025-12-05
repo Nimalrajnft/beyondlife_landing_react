@@ -1,0 +1,157 @@
+.contentPlace{
+    #s_pop{
+        .fpp_w{
+          height: 100vh;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        position: fixed;
+        top: 0;
+        left: 0;
+        right: 0;
+        margin: 0 auto;
+        z-index: 1000;
+         overflow: hidden;
+         .fpp_inr{
+          max-width: 33em;
+          margin: 0 auto;
+          width: 100%;
+          position: relative;
+          display: flex;
+          align-items: center;
+          justify-content: center;
+          background: #fcfcfc;
+          border-radius: 0.6em;
+          position: relative;
+          overflow: hidden;
+              border: 1px solid #eee;
+          height: 100%;
+          height: 50vh;
+          .fpp_img{
+            height: 100%;
+            flex: 45%;
+            img{
+              width: 100%;
+              height: 100%;
+              object-fit: cover;
+              max-width: 100%;
+            }
+          }
+          .fpp_cnt{
+            text-align: center;
+        padding: 0 3em;
+        flex: 70%;
+            h2{
+              color:black;
+                line-height: 1.6;
+              font-weight: bold;
+              margin-bottom: 0.6em;
+            }
+            p{
+              font-size: 0.6em;
+              color: #939393;
+              line-height: 1.6;
+            }
+            a{
+                cursor: pointer;
+     text-decoration:none;
+    outline: none;
+              background: #000;
+              color: #fff;
+              padding: 0.6em 2.8em;
+              border-radius: 1em;
+              margin-top: 2em;
+              font-size: 0.5em;
+            
+            }
+          }
+         }
+         
+        }
+      }
+      @media screen and (max-width:767px){
+        #s_pop{
+          .fpp_w{
+            height: 100vh;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+         top: 0;
+        left: auto;
+        right: auto;
+        margin: 0 auto;
+        z-index: 1  000;
+        bottom: auto;
+        .fpp_inr{
+          max-width: 84%;
+          margin: 0 auto;
+          width: 100%;
+          position: relative;
+          display: block;
+          align-items: center;
+          justify-content: center;
+          background: #fcfcfc;
+          border-radius: 0.6em;
+          position: relative;
+          overflow: hidden;
+          height: auto;
+          padding: 2em;
+          .fpp_img{
+            height: auto;
+        flex: 45%;
+        margin-bottom: 1em;
+            img{
+              width: 100%;
+              height: 50vh;
+              object-fit: cover;
+              max-width: 100%;
+              border-radius: 0.6em;
+            }
+          }
+          .fpp_cnt{
+            font-size: 170%;
+            padding: 0 1em;
+            h2{
+    
+            }
+            p{
+    
+            }
+            a{
+              
+            }
+          }
+        }
+           
+          }
+        }
+      }
+      @media screen and (max-width:480px){
+        #s_pop{
+          .fpp_w{
+            .fpp_inr{
+              padding: 1em;
+              .fpp_img{
+                img{
+                  height: 40vh;
+                }
+              }
+              .fpp_cnt{
+                font-size: 140%;
+                padding: 0 1em;
+                h2{
+        
+                }
+                p{
+        
+                }
+                a{
+                
+                }
+              }
+            }
+           
+          }
+        }
+      }
+}
